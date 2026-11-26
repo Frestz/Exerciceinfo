@@ -2,26 +2,29 @@
 
 int main()
 {
+    // Exercice 1
+    printf("Bonjour Madame.\n");
+    printf("Bonjour Monsieur.\n");
 
-    printf("Bonjour.\n");
+     // Exercice 2
     printf("Je m'appelle Paul.\n");
     printf("J'apprends le langage C !\n");
 
     printf("\n");
-
+    // Exercice 3
     printf("Je m'appelle Liuxing.\n");
     printf("J'ai 15 ans.\n");
     printf("J'aime les jeux vidéos.\n");
 
     printf("\n");
-
+    // Exercice 4    
     printf("*****\n");
     printf("*****\n");
     printf("*****\n");
     printf("*****\n");
 
     printf("\n");
-
+    
     printf("+\n");
     printf("++\n");
     printf("+++\n");
@@ -29,7 +32,7 @@ int main()
     printf("+++++\n");
 
     printf("\n");
-
+    // Exercice 5
     printf("==============================\n");
     printf("       MA CARTE DE VISITE    \n");
     printf("==============================\n");
@@ -39,7 +42,7 @@ int main()
     printf("Email : exemple@email.com\n");
     printf("==============================\n");
 
-
+    // Exercice 6
 printf("L        I I I   U        U  X     X   I I I   N     N   G G G  \n");
 printf("L          I     U        U   X   X      I     NN    N  G       \n");
 printf("L          I     U        U    X X       I     N N   N  G   G G \n");
@@ -47,7 +50,7 @@ printf("L          I     U        U   X   X      I     N  N  N  G     G \n");
 printf("L L L L  I I I     U U U U   X     X   I I I   N   N N   G G G  \n");
 
     printf("\n");
-
+    // Exercice 7
     printf("+----------------------------------+\n");
     printf("|          SUPER MARIO BROS          |\n");
     printf("+----------------------------------+\n");
@@ -57,7 +60,7 @@ printf("L L L L  I I I     U U U U   X     X   I I I   N   N N   G G G  \n");
     printf("|                                  |\n");
     printf("|   @                      /\\      |\n");
     printf("====================================\n");
-
+    // Exercice 8
     printf("====================================\n");
     printf(" BIENVENUE DANS MON PROGRAMME\n");
     printf("====================================\n");
@@ -1628,3 +1631,1525 @@ int main()
 
     return 0;
 }
+
+
+#include <stdio.h>
+
+// Exercice 1
+void afficherTitre()
+{
+    printf("====================\n");
+    printf("MON PROGRAMME\n");
+    printf("====================\n");
+}
+
+// Exercice 2
+void afficherMenu()
+{
+    printf("Menu\n");
+}
+
+void afficherFin()
+{
+    printf("Fin du programme.\n");
+}
+
+// Exercice 3
+int carre(int nombre)
+{
+    return nombre * nombre;
+}
+
+// Exercice 4
+int cube(int nombre)
+{
+    return nombre * nombre * nombre;
+}
+
+// Exercice 5
+int maximum(int a, int b)
+{
+    if(a > b)
+    {
+        return a;
+    }
+    else
+    {
+        return b;
+    }
+}
+
+// Exercice 6
+int estPair(int nombre)
+{
+    if(nombre % 2 == 0)
+    {
+        return 1;
+    }
+    else
+    {
+        return 0;
+    }
+}
+
+// Exercice 7
+float moyenne(float note1, float note2)
+{
+    return (note1 + note2) / 2;
+}
+
+// Exercice 8
+int addition(int a, int b)
+{
+    return a + b;
+}
+
+int soustraction(int a, int b)
+{
+    return a - b;
+}
+
+int multiplication(int a, int b)
+{
+    return a * b;
+}
+
+float division(float a, float b)
+{
+    return a / b;
+}
+
+void calculatrice()
+{
+    int choix;
+    float a, b;
+
+    printf("1. Addition\n");
+    printf("2. Soustraction\n");
+    printf("3. Multiplication\n");
+    printf("4. Division\n");
+    printf("Votre choix : ");
+    scanf("%d", &choix);
+
+    printf("Entrez le premier nombre : ");
+    scanf("%f", &a);
+
+    printf("Entrez le deuxieme nombre : ");
+    scanf("%f", &b);
+
+    switch(choix)
+    {
+        case 1:
+            printf("Resultat : %.2f\n", addition(a, b));
+            break;
+
+        case 2:
+            printf("Resultat : %.2f\n", soustraction(a, b));
+            break;
+
+        case 3:
+            printf("Resultat : %.2f\n", multiplication(a, b));
+            break;
+
+        case 4:
+            if(b != 0)
+            {
+                printf("Resultat : %.2f\n", division(a, b));
+            }
+            else
+            {
+                printf("Division impossible.\n");
+            }
+            break;
+
+        default:
+            printf("Choix invalide.\n");
+    }
+}
+
+int main()
+{
+    int nombre;
+    int a, b;
+    float note1, note2;
+
+    // Exercice 1
+    afficherTitre();
+
+    // Exercice 2
+    afficherMenu();
+    afficherFin();
+
+    // Exercice 3
+    printf("Saisissez un nombre : ");
+    scanf("%d", &nombre);
+
+    printf("Carre = %d\n", carre(nombre));
+
+    // Exercice 4
+    printf("Cube = %d\n", cube(nombre));
+
+    // Exercice 5
+    printf("Saisissez deux nombres : ");
+    scanf("%d %d", &a, &b);
+
+    printf("Maximum = %d\n", maximum(a, b));
+
+    // Exercice 6
+    printf("Saisissez un nombre : ");
+    scanf("%d", &nombre);
+
+    if(estPair(nombre) == 1)
+    {
+        printf("Le nombre est pair.\n");
+    }
+    else
+    {
+        printf("Le nombre est impair.\n");
+    }
+
+    // Exercice 7
+    printf("Saisissez deux notes : ");
+    scanf("%f %f", &note1, &note2);
+
+    printf("Moyenne = %.2f\n", moyenne(note1, note2));
+
+    // Exercice 8
+    calculatrice();
+
+    return 0;
+}
+
+
+#include <stdio.h>
+
+// Exercice 1
+void afficherNombre(int nombre)
+{
+    printf("Nombre = %d\n", nombre);
+}
+
+// Exercice 2
+int carre(int nombre)
+{
+    return nombre * nombre;
+}
+
+// Exercice 3
+int cube(int nombre)
+{
+    return nombre * nombre * nombre;
+}
+
+// Exercice 4
+int addition(int a, int b)
+{
+    return a + b;
+}
+
+// Exercice 5
+int maximum(int a, int b)
+{
+    if(a > b)
+    {
+        return a;
+    }
+    else
+    {
+        return b;
+    }
+}
+
+// Exercice 6
+float aireRectangle(float longueur, float largeur)
+{
+    return longueur * largeur;
+}
+
+// Exercice 7
+float calculTVA(float prixHT)
+{
+    return prixHT * 1.21;
+}
+
+// Exercice 8
+void tableMultiplication(int nombre)
+{
+    int i;
+
+    for(i = 1; i <= 10; i++)
+    {
+        printf("%d x %d = %d\n", nombre, i, nombre * i);
+    }
+}
+
+// Exercice 9
+int soustraction(int a, int b)
+{
+    return a - b;
+}
+
+int multiplication(int a, int b)
+{
+    return a * b;
+}
+
+float division(int a, int b)
+{
+    return (float) a / b;
+}
+
+void calculatrice()
+{
+    int choix;
+    int a, b;
+
+    printf("1. Addition\n");
+    printf("2. Soustraction\n");
+    printf("3. Multiplication\n");
+    printf("4. Division\n");
+    printf("Votre choix : ");
+    scanf("%d", &choix);
+
+    printf("Entrez le premier nombre : ");
+    scanf("%d", &a);
+
+    printf("Entrez le deuxieme nombre : ");
+    scanf("%d", &b);
+
+    switch(choix)
+    {
+        case 1:
+            printf("Resultat : %d\n", addition(a, b));
+            break;
+
+        case 2:
+            printf("Resultat : %d\n", soustraction(a, b));
+            break;
+
+        case 3:
+            printf("Resultat : %d\n", multiplication(a, b));
+            break;
+
+        case 4:
+            if(b != 0)
+            {
+                printf("Resultat : %.2f\n", division(a, b));
+            }
+            else
+            {
+                printf("Division impossible.\n");
+            }
+            break;
+
+        default:
+            printf("Choix invalide.\n");
+    }
+}
+
+int main()
+{
+    int nombre;
+    int a, b;
+    float longueur, largeur;
+    float prixHT;
+
+    // Exercice 1
+    printf("Saisissez un nombre : ");
+    scanf("%d", &nombre);
+
+    afficherNombre(nombre);
+
+    // Exercice 2
+    printf("Carre de %d = %d\n", nombre, carre(nombre));
+    printf("Carre de 5 = %d\n", carre(5));
+    printf("Carre de 10 = %d\n", carre(10));
+
+    // Exercice 3
+    printf("Cube de %d = %d\n", nombre, cube(nombre));
+
+    // Exercice 4
+    printf("Saisissez deux nombres : ");
+    scanf("%d %d", &a, &b);
+
+    printf("Addition = %d\n", addition(a, b));
+
+    // Exercice 5
+    printf("Maximum = %d\n", maximum(a, b));
+
+    // Exercice 6
+    printf("Saisissez la longueur : ");
+    scanf("%f", &longueur);
+
+    printf("Saisissez la largeur : ");
+    scanf("%f", &largeur);
+
+    printf("Aire = %.2f\n", aireRectangle(longueur, largeur));
+
+    // Exercice 7
+    printf("Saisissez le prix HT : ");
+    scanf("%f", &prixHT);
+
+    printf("Prix TVAC = %.2f\n", calculTVA(prixHT));
+
+    // Exercice 8
+    printf("Saisissez un nombre : ");
+    scanf("%d", &nombre);
+
+    tableMultiplication(nombre);
+
+    // Exercice 9
+    calculatrice();
+
+    return 0;
+}
+
+
+#include <stdio.h>
+
+int main()
+{
+    // Exercice 1
+    int nombres[10] = {2, 4, 6, 8, 10, 12, 14, 16, 18, 20};
+    int i;
+
+    printf("Exercice 1 - Affichage\n");
+
+    for(i = 0; i < 10; i++)
+    {
+        printf("%d\n", nombres[i]);
+    }
+
+    // Exercice 2
+    int notes[5];
+
+    printf("\nExercice 2 - Saisie\n");
+
+    for(i = 0; i < 5; i++)
+    {
+        printf("Saisissez un nombre : ");
+        scanf("%d", &notes[i]);
+    }
+
+    printf("Les nombres saisis sont :\n");
+
+    for(i = 0; i < 5; i++)
+    {
+        printf("%d\n", notes[i]);
+    }
+
+    // Exercice 3
+    int somme = 0;
+
+    for(i = 0; i < 5; i++)
+    {
+        somme = somme + notes[i];
+    }
+
+    printf("\nExercice 3 - Somme\n");
+    printf("Somme = %d\n", somme);
+
+    // Exercice 4
+    float moyenne;
+
+    moyenne = (float)somme / 5;
+
+    printf("\nExercice 4 - Moyenne\n");
+    printf("Moyenne = %.2f\n", moyenne);
+
+    // Exercice 5
+    int maximum = notes[0];
+
+    for(i = 1; i < 5; i++)
+    {
+        if(notes[i] > maximum)
+        {
+            maximum = notes[i];
+        }
+    }
+
+    printf("\nExercice 5 - Maximum\n");
+    printf("Maximum = %d\n", maximum);
+
+    // Exercice 6
+    int minimum = notes[0];
+
+    for(i = 1; i < 5; i++)
+    {
+        if(notes[i] < minimum)
+        {
+            minimum = notes[i];
+        }
+    }
+
+    printf("\nExercice 6 - Minimum\n");
+    printf("Minimum = %d\n", minimum);
+
+    // Exercice 7
+    int compteur = 0;
+
+    for(i = 0; i < 5; i++)
+    {
+        if(notes[i] >= 10)
+        {
+            compteur++;
+        }
+    }
+
+    printf("\nExercice 7 - Compter\n");
+    printf("Nombre de notes superieures ou egales a 10 : %d\n", compteur);
+
+    // Exercice 8
+    int recherche;
+    int trouve = 0;
+
+    printf("\nExercice 8 - Recherche simple\n");
+    printf("Saisissez un nombre a rechercher : ");
+    scanf("%d", &recherche);
+
+    for(i = 0; i < 5; i++)
+    {
+        if(notes[i] == recherche)
+        {
+            trouve = 1;
+        }
+    }
+
+    if(trouve == 1)
+    {
+        printf("Le nombre est present dans le tableau.\n");
+    }
+    else
+    {
+        printf("Le nombre n'est pas present dans le tableau.\n");
+    }
+
+    // Exercice 9
+    printf("\nExercice 9 - Inverser l'ordre d'affichage\n");
+
+    for(i = 4; i >= 0; i--)
+    {
+        printf("%d\n", notes[i]);
+    }
+
+    return 0;
+}
+
+
+#include <stdio.h>
+#include <string.h>
+
+// Exercice 1
+int main()
+{
+    char prenom[50] = "Alice";
+
+    printf("Exercice 1 - Affichage\n");
+    printf("%s\n", prenom);
+
+    // Exercice 2
+    printf("\nExercice 2 - Saisie\n");
+
+    printf("Saisissez votre prenom : ");
+    scanf("%49s", prenom);
+
+    printf("Votre prenom est : %s\n", prenom);
+
+    // Exercice 3
+    printf("\nExercice 3 - Longueur\n");
+
+    printf("Longueur du prenom : %d\n", (int)strlen(prenom));
+
+    // Exercice 4
+    char copie[50];
+
+    strcpy(copie, prenom);
+
+    printf("\nExercice 4 - Copie\n");
+    printf("Premiere chaine : %s\n", prenom);
+    printf("Deuxieme chaine : %s\n", copie);
+
+    // Exercice 5
+    char nom[50] = "Dupont";
+    char nomComplet[100] = "";
+
+    strcpy(nomComplet, prenom);
+    strcat(nomComplet, " ");
+    strcat(nomComplet, nom);
+
+    printf("\nExercice 5 - Concaténation\n");
+    printf("Nom complet : %s\n", nomComplet);
+
+    // Exercice 6
+    char prenom1[50];
+    char prenom2[50];
+
+    printf("\nExercice 6 - Comparaison\n");
+
+    printf("Saisissez un premier prenom : ");
+    scanf("%49s", prenom1);
+
+    printf("Saisissez un deuxieme prenom : ");
+    scanf("%49s", prenom2);
+
+    if(strcmp(prenom1, prenom2) == 0)
+    {
+        printf("Les deux prenoms sont identiques.\n");
+    }
+    else
+    {
+        printf("Les deux prenoms sont differents.\n");
+    }
+
+    // Exercice 7
+    printf("\nExercice 7 - Initiales\n");
+
+    printf("Premiere lettre : %c\n", prenom[0]);
+    printf("Derniere lettre : %c\n", prenom[strlen(prenom) - 1]);
+
+    // Exercice 8
+    int i;
+    int compteur = 0;
+    int longueur = strlen(prenom);
+
+    printf("\nExercice 8 - Compter les voyelles\n");
+
+    for(i = 0; i < longueur; i++)
+    {
+        if(prenom[i] == 'a' || prenom[i] == 'e' ||
+           prenom[i] == 'i' || prenom[i] == 'o' ||
+           prenom[i] == 'u' || prenom[i] == 'y' ||
+           prenom[i] == 'A' || prenom[i] == 'E' ||
+           prenom[i] == 'I' || prenom[i] == 'O' ||
+           prenom[i] == 'U' || prenom[i] == 'Y')
+        {
+            compteur++;
+        }
+    }
+
+    printf("Nombre de voyelles : %d\n", compteur);
+
+    // Exercice 9
+    printf("\nExercice 9 - Inverser l'affichage\n");
+
+    for(i = longueur - 1; i >= 0; i--)
+    {
+        printf("%c", prenom[i]);
+    }
+
+    printf("\n");
+
+    // Exercice 10
+    char prenomCarnet[50];
+    char nomCarnet[50];
+
+    printf("\nExercice 10 - Mini carnet\n");
+
+    printf("Saisissez un prenom : ");
+    scanf("%49s", prenomCarnet);
+
+    printf("Saisissez un nom : ");
+    scanf("%49s", nomCarnet);
+
+    printf("\nNom : %s\n", nomCarnet);
+    printf("Prenom : %s\n", prenomCarnet);
+
+    return 0;
+}
+
+
+#include <stdio.h>
+#include <string.h>
+
+// Exercice 10 - Fonctions
+void encoderPrenoms(char prenoms[5][50])
+{
+    int i;
+
+    for(i = 0; i < 5; i++)
+    {
+        printf("Saisissez un prenom : ");
+        scanf("%49s", prenoms[i]);
+    }
+}
+
+void afficherPrenoms(char prenoms[5][50])
+{
+    int i;
+
+    for(i = 0; i < 5; i++)
+    {
+        printf("%s\n", prenoms[i]);
+    }
+}
+
+int rechercherPrenom(char prenoms[5][50], char recherche[50])
+{
+    int i;
+
+    for(i = 0; i < 5; i++)
+    {
+        if(strcmp(prenoms[i], recherche) == 0)
+        {
+            return 1;
+        }
+    }
+
+    return 0;
+}
+
+int main()
+{
+    int i;
+
+    // Exercice 1
+    char liste[5][50] = {"Alice", "Lucas", "Thomas", "Emma", "Louis"};
+
+    printf("Exercice 1 - Liste de prenoms\n");
+
+    afficherPrenoms(liste);
+
+    // Exercice 2
+    char prenoms[5][50];
+
+    printf("\nExercice 2 - Encodage\n");
+
+    encoderPrenoms(prenoms);
+
+    printf("\nLes prenoms saisis sont :\n");
+    afficherPrenoms(prenoms);
+
+    // Exercice 3
+    char recherche[50];
+
+    printf("\nExercice 3 - Recherche\n");
+
+    printf("Quel prenom recherchez-vous ? ");
+    scanf("%49s", recherche);
+
+    if(rechercherPrenom(prenoms, recherche) == 1)
+    {
+        printf("Le prenom est present dans la liste.\n");
+    }
+    else
+    {
+        printf("Le prenom n'est pas present dans la liste.\n");
+    }
+
+    // Exercice 4
+    int compteur = 0;
+
+    printf("\nExercice 4 - Compter\n");
+
+    for(i = 0; i < 5; i++)
+    {
+        if(strlen(prenoms[i]) > 0)
+        {
+            compteur++;
+        }
+    }
+
+    printf("Nombre de prenoms encodes : %d\n", compteur);
+
+    // Exercice 5
+    int plusLong = 0;
+
+    for(i = 1; i < 5; i++)
+    {
+        if(strlen(prenoms[i]) > strlen(prenoms[plusLong]))
+        {
+            plusLong = i;
+        }
+    }
+
+    printf("\nExercice 5 - Plus long prenom\n");
+    printf("Le plus long prenom est : %s\n", prenoms[plusLong]);
+
+    // Exercice 6
+    printf("\nExercice 6 - Ordre inverse\n");
+
+    for(i = 4; i >= 0; i--)
+    {
+        printf("%s\n", prenoms[i]);
+    }
+
+    // Exercice 7
+    int indice;
+
+    printf("\nExercice 7 - Modifier un prenom\n");
+
+    printf("Saisissez un indice entre 1 et 5 : ");
+    scanf("%d", &indice);
+
+    if(indice >= 1 && indice <= 5)
+    {
+        printf("Saisissez le nouveau prenom : ");
+        scanf("%49s", prenoms[indice - 1]);
+
+        printf("Nouvelle liste :\n");
+        afficherPrenoms(prenoms);
+    }
+    else
+    {
+        printf("Indice invalide.\n");
+    }
+
+    // Exercice 8
+    char villes[10][50] = {
+        "Bruxelles", "Paris", "Londres", "Madrid", "Rome",
+        "Berlin", "Amsterdam", "Lisbonne", "Tokyo", "Huy"
+    };
+
+    printf("\nExercice 8 - Liste de villes\n");
+
+    for(i = 0; i < 10; i++)
+    {
+        printf("%d. %s\n", i + 1, villes[i]);
+    }
+
+    // Exercice 9
+    char noms[3][50] = {"Dupont", "Martin", "Durand"};
+    char prenomsCarnet[3][50] = {"Alice", "Lucas", "Emma"};
+
+    printf("\nExercice 9 - Mini repertoire\n");
+
+    printf("Nom\t\tPrenom\n");
+
+    for(i = 0; i < 3; i++)
+    {
+        printf("%s\t\t%s\n", noms[i], prenomsCarnet[i]);
+    }
+
+    // Exercice 10
+    printf("\nExercice 10 - Fonctions\n");
+
+    printf("Liste des prenoms :\n");
+    afficherPrenoms(prenoms);
+
+    printf("Recherche d'un prenom : ");
+    scanf("%49s", recherche);
+
+    if(rechercherPrenom(prenoms, recherche) == 1)
+    {
+        printf("Prenom trouve.\n");
+    }
+    else
+    {
+        printf("Prenom non trouve.\n");
+    }
+
+    return 0;
+}
+
+
+#include <stdio.h>
+
+// Exercice 7
+void sauvegarder(int notes[5])
+{
+    FILE *fichier;
+    int i;
+
+    fichier = fopen("notes.txt", "w");
+
+    if(fichier == NULL)
+    {
+        printf("Erreur lors de la sauvegarde.\n");
+    }
+    else
+    {
+        for(i = 0; i < 5; i++)
+        {
+            fprintf(fichier, "%d\n", notes[i]);
+        }
+
+        fclose(fichier);
+        printf("Notes sauvegardees.\n");
+    }
+}
+
+// Exercice 8
+int charger(int notes[5])
+{
+    FILE *fichier;
+    int i;
+
+    fichier = fopen("notes.txt", "r");
+
+    if(fichier == NULL)
+    {
+        printf("Le fichier n'existe pas.\n");
+        return 0;
+    }
+
+    for(i = 0; i < 5; i++)
+    {
+        if(fscanf(fichier, "%d", &notes[i]) != 1)
+        {
+            printf("Erreur de lecture.\n");
+            fclose(fichier);
+            return 0;
+        }
+    }
+
+    fclose(fichier);
+    return 1;
+}
+
+// Exercice 10
+void ecrirePrenom(char prenom[50])
+{
+    FILE *fichier;
+
+    fichier = fopen("prenom.txt", "w");
+
+    if(fichier == NULL)
+    {
+        printf("Erreur lors de l'ouverture du fichier.\n");
+    }
+    else
+    {
+        fprintf(fichier, "%s\n", prenom);
+        fclose(fichier);
+    }
+}
+
+void lirePrenom()
+{
+    FILE *fichier;
+    char prenom[50];
+
+    fichier = fopen("prenom.txt", "r");
+
+    if(fichier == NULL)
+    {
+        printf("Le fichier n'existe pas.\n");
+    }
+    else
+    {
+        fscanf(fichier, "%49s", prenom);
+        printf("Prenom : %s\n", prenom);
+        fclose(fichier);
+    }
+}
+
+void ecrireLignes()
+{
+    FILE *fichier;
+
+    fichier = fopen("lignes.txt", "w");
+
+    if(fichier == NULL)
+    {
+        printf("Erreur lors de l'ouverture du fichier.\n");
+    }
+    else
+    {
+        fprintf(fichier, "Premiere ligne\n");
+        fprintf(fichier, "Deuxieme ligne\n");
+        fprintf(fichier, "Troisieme ligne\n");
+
+        fclose(fichier);
+    }
+}
+
+void ajouterJournal()
+{
+    FILE *fichier;
+
+    fichier = fopen("journal.txt", "a");
+
+    if(fichier == NULL)
+    {
+        printf("Erreur lors de l'ouverture du journal.\n");
+    }
+    else
+    {
+        fprintf(fichier, "Le programme a ete lance.\n");
+        fclose(fichier);
+    }
+}
+
+int main()
+{
+    // Exercice 1
+    FILE *fichier;
+    char prenom[50] = "Liuxing";
+
+    fichier = fopen("prenom.txt", "w");
+
+    if(fichier != NULL)
+    {
+        fprintf(fichier, "%s\n", prenom);
+        fclose(fichier);
+        printf("Prenom enregistre.\n");
+    }
+    else
+    {
+        printf("Erreur lors de l'ouverture du fichier.\n");
+    }
+
+    printf("\n");
+
+    // Exercice 2
+    char prenomLu[50];
+
+    fichier = fopen("prenom.txt", "r");
+
+    if(fichier != NULL)
+    {
+        fscanf(fichier, "%49s", prenomLu);
+        printf("Prenom dans le fichier : %s\n", prenomLu);
+        fclose(fichier);
+    }
+    else
+    {
+        printf("Le fichier n'existe pas.\n");
+    }
+
+    printf("\n");
+
+    // Exercice 3
+    fichier = fopen("lignes.txt", "w");
+
+    if(fichier != NULL)
+    {
+        fprintf(fichier, "Premiere ligne\n");
+        fprintf(fichier, "Deuxieme ligne\n");
+        fprintf(fichier, "Troisieme ligne\n");
+
+        fclose(fichier);
+        printf("Les lignes ont ete enregistrees.\n");
+    }
+
+    printf("\n");
+
+    // Exercice 4
+    int notes[5];
+    int i;
+
+    for(i = 0; i < 5; i++)
+    {
+        printf("Saisissez une note : ");
+        scanf("%d", &notes[i]);
+    }
+
+    sauvegarder(notes);
+
+    printf("\n");
+
+    // Exercice 5
+    printf("Notes sauvegardees :\n");
+
+    if(charger(notes) == 1)
+    {
+        for(i = 0; i < 5; i++)
+        {
+            printf("Note %d : %d\n", i + 1, notes[i]);
+        }
+    }
+
+    printf("\n");
+
+    // Exercice 6
+    ajouterJournal();
+
+    printf("Nouvelle ligne ajoutee au journal.\n");
+
+    printf("\n");
+
+    // Exercice 7
+    printf("Exercice 7 - Sauvegarde automatique\n");
+
+    sauvegarder(notes);
+
+    printf("\n");
+
+    // Exercice 8
+    printf("Exercice 8 - Chargement automatique\n");
+
+    if(charger(notes) == 1)
+    {
+        printf("Chargement reussi.\n");
+    }
+
+    printf("\n");
+
+    // Exercice 9
+    printf("Exercice 9 - Verification\n");
+
+    fichier = fopen("fichier_inexistant.txt", "r");
+
+    if(fichier == NULL)
+    {
+        printf("Le fichier n'existe pas.\n");
+    }
+    else
+    {
+        printf("Le fichier existe.\n");
+        fclose(fichier);
+    }
+
+    printf("\n");
+
+    // Exercice 10
+    printf("Exercice 10 - Reorganisation\n");
+
+    ecrirePrenom(prenom);
+    lirePrenom();
+    ecrireLignes();
+    ajouterJournal();
+
+    return 0;
+}
+
+
+#include <stdio.h>
+#include <string.h>
+
+// Exercice 6 et 10
+int rechercherNom(char noms[][30], int nbContacts, char nomRecherche[])
+{
+    int i;
+
+    for(i = 0; i < nbContacts; i++)
+    {
+        if(strcmp(noms[i], nomRecherche) == 0)
+        {
+            return i;
+        }
+    }
+
+    return -1;
+}
+
+// Exercice 7
+void afficherContact(int position, char prenoms[][30], char noms[][30], char villes[][30])
+{
+    printf("Prenom : %s\n", prenoms[position]);
+    printf("Nom : %s\n", noms[position]);
+    printf("Ville : %s\n", villes[position]);
+}
+
+int main()
+{
+    // Exercice 1
+    int nombres[5] = {12, 25, 8, 42, 17};
+    int nombreRecherche;
+    int position;
+    int i;
+
+    printf("Exercice 1 - Rechercher un nombre\n");
+
+    printf("Saisissez un nombre : ");
+    scanf("%d", &nombreRecherche);
+
+    position = -1;
+
+    for(i = 0; i < 5; i++)
+    {
+        if(nombres[i] == nombreRecherche)
+        {
+            position = i;
+        }
+    }
+
+    if(position != -1)
+    {
+        printf("Le nombre est present.\n");
+    }
+    else
+    {
+        printf("Le nombre est absent.\n");
+    }
+
+    printf("\n");
+
+    // Exercice 2
+    printf("Exercice 2 - Position\n");
+
+    if(position != -1)
+    {
+        printf("Position : %d\n", position + 1);
+    }
+    else
+    {
+        printf("Aucune position trouvee.\n");
+    }
+
+    printf("\n");
+
+    // Exercice 3
+    char prenoms[5][30] = {"Lucas", "Thomas", "Alex", "Marie", "Nathan"};
+    char prenomRecherche[30];
+
+    printf("Exercice 3 - Recherche d'un prenom\n");
+
+    printf("Saisissez un prenom : ");
+    scanf("%29s", prenomRecherche);
+
+    position = rechercherNom(prenoms, 5, prenomRecherche);
+
+    if(position != -1)
+    {
+        printf("Prenom trouve.\n");
+    }
+    else
+    {
+        printf("Prenom introuvable.\n");
+    }
+
+    printf("\n");
+
+    // Exercice 4
+    char noms[5][30] = {"Dupont", "Martin", "Durand", "Petit", "Leroy"};
+    char nomRecherche[30];
+
+    printf("Exercice 4 - Recherche d'un nom\n");
+
+    printf("Saisissez un nom : ");
+    scanf("%29s", nomRecherche);
+
+    position = rechercherNom(noms, 5, nomRecherche);
+
+    if(position != -1)
+    {
+        printf("Nom trouve.\n");
+    }
+    else
+    {
+        printf("Nom introuvable.\n");
+    }
+
+    printf("\n");
+
+    // Exercice 5
+    char villes[5][30] = {"Paris", "Bruxelles", "Liege", "Namur", "Lille"};
+    char villeRecherche[30];
+
+    printf("Exercice 5 - Recherche d'une ville\n");
+
+    printf("Saisissez une ville : ");
+    scanf("%29s", villeRecherche);
+
+    position = rechercherNom(villes, 5, villeRecherche);
+
+    if(position != -1)
+    {
+        printf("Ville trouvee.\n");
+    }
+    else
+    {
+        printf("Ville introuvable.\n");
+    }
+
+    printf("\n");
+
+    // Exercice 7
+    char prenomsContacts[5][30] = {"Lucas", "Thomas", "Alex", "Marie", "Nathan"};
+    char nomsContacts[5][30] = {"Dupont", "Martin", "Durand", "Petit", "Leroy"};
+    char villesContacts[5][30] = {"Paris", "Bruxelles", "Liege", "Namur", "Lille"};
+
+    printf("Exercice 7 - Informations du contact\n");
+
+    printf("Saisissez un nom : ");
+    scanf("%29s", nomRecherche);
+
+    position = rechercherNom(nomsContacts, 5, nomRecherche);
+
+    if(position != -1)
+    {
+        afficherContact(position, prenomsContacts, nomsContacts, villesContacts);
+    }
+    else
+    {
+        printf("Contact introuvable.\n");
+    }
+
+    printf("\n");
+
+    // Exercice 8
+    int choix;
+
+    printf("Exercice 8 - Recherche repetee\n");
+
+    do
+    {
+        printf("\n1. Rechercher un contact\n");
+        printf("0. Quitter\n");
+
+        printf("Votre choix : ");
+        scanf("%d", &choix);
+
+        if(choix == 1)
+        {
+            printf("Saisissez un nom : ");
+            scanf("%29s", nomRecherche);
+
+            position = rechercherNom(nomsContacts, 5, nomRecherche);
+
+            if(position != -1)
+            {
+                afficherContact(position, prenomsContacts, nomsContacts, villesContacts);
+            }
+            else
+            {
+                printf("Contact introuvable.\n");
+            }
+        }
+        else if(choix != 0)
+        {
+            printf("Choix invalide.\n");
+        }
+
+    } while(choix != 0);
+
+    printf("\n");
+
+    // Exercice 9
+    char lettre;
+    int trouve = 0;
+
+    printf("Exercice 9 - Recherche partielle\n");
+
+    printf("Saisissez une lettre : ");
+    scanf(" %c", &lettre);
+
+    for(i = 0; i < 5; i++)
+    {
+        if(prenomsContacts[i][0] == lettre)
+        {
+            printf("%s %s\n", prenomsContacts[i], nomsContacts[i]);
+            trouve = 1;
+        }
+    }
+
+    if(trouve == 0)
+    {
+        printf("Aucun contact trouve.\n");
+    }
+
+    return 0;
+}
+
+
+#include <stdio.h>
+#include <string.h>
+
+// Exercice 6
+void trierNombres(int tableau[], int taille)
+{
+    int i, j, min, temp;
+
+    // Parcourir le tableau
+    for(i = 0; i < taille - 1; i++)
+    {
+        min = i;
+
+        // Chercher le plus petit nombre
+        for(j = i + 1; j < taille; j++)
+        {
+            if(tableau[j] < tableau[min])
+            {
+                min = j;
+            }
+        }
+
+        // Echanger les deux nombres
+        temp = tableau[i];
+        tableau[i] = tableau[min];
+        tableau[min] = temp;
+    }
+}
+
+// Exercice 2
+void trierDecroissant(int tableau[], int taille)
+{
+    int i, j, max, temp;
+
+    for(i = 0; i < taille - 1; i++)
+    {
+        max = i;
+
+        for(j = i + 1; j < taille; j++)
+        {
+            if(tableau[j] > tableau[max])
+            {
+                max = j;
+            }
+        }
+
+        temp = tableau[i];
+        tableau[i] = tableau[max];
+        tableau[max] = temp;
+    }
+}
+
+// Exercice 7
+void trierPrenoms(char prenoms[][30], int nbPrenoms)
+{
+    int i, j;
+    char temp[30];
+
+    for(i = 0; i < nbPrenoms - 1; i++)
+    {
+        for(j = i + 1; j < nbPrenoms; j++)
+        {
+            if(strcmp(prenoms[i], prenoms[j]) > 0)
+            {
+                strcpy(temp, prenoms[i]);
+                strcpy(prenoms[i], prenoms[j]);
+                strcpy(prenoms[j], temp);
+            }
+        }
+    }
+}
+
+// Afficher un tableau de nombres
+void afficherNombres(int tableau[], int taille)
+{
+    int i;
+
+    for(i = 0; i < taille; i++)
+    {
+        printf("%d ", tableau[i]);
+    }
+
+    printf("\n");
+}
+
+// Afficher une liste de prenoms
+void afficherPrenoms(char prenoms[][30], int taille)
+{
+    int i;
+
+    for(i = 0; i < taille; i++)
+    {
+        printf("%s\n", prenoms[i]);
+    }
+}
+
+int main()
+{
+    // Exercice 1
+    int nombres[10] = {45, 12, 89, 3, 27, 56, 1, 34, 78, 9};
+
+    printf("Exercice 1 - Trier un tableau\n");
+
+    trierNombres(nombres, 10);
+
+    afficherNombres(nombres, 10);
+
+    printf("\n");
+
+    // Exercice 2
+    printf("Exercice 2 - Ordre decroissant\n");
+
+    trierDecroissant(nombres, 10);
+
+    afficherNombres(nombres, 10);
+
+    printf("\n");
+
+    // Exercice 3
+    int tableau[10] = {45, 12, 89, 3, 27, 56, 1, 34, 78, 9};
+
+    printf("Exercice 3 - Affichage avant/apres\n");
+
+    printf("Avant le tri :\n");
+    afficherNombres(tableau, 10);
+
+    trierNombres(tableau, 10);
+
+    printf("Apres le tri :\n");
+    afficherNombres(tableau, 10);
+
+    printf("\n");
+
+    // Exercice 4
+    char prenoms[5][30] = {"Thomas", "Alex", "Lucas", "Marie", "Nathan"};
+
+    printf("Exercice 4 - Trier des prenoms\n");
+
+    trierPrenoms(prenoms, 5);
+
+    afficherPrenoms(prenoms, 5);
+
+    printf("\n");
+
+    // Exercice 5
+    char villes[5][30] = {"Paris", "Bruxelles", "Liege", "Namur", "Lille"};
+
+    printf("Exercice 5 - Trier des villes\n");
+
+    trierPrenoms(villes, 5);
+
+    afficherPrenoms(villes, 5);
+
+    printf("\n");
+
+    // Exercice 8
+    int dejaTrie[5] = {1, 2, 3, 4, 5};
+    int inverse[5] = {5, 4, 3, 2, 1};
+    int doublons[5] = {3, 1, 3, 2, 1};
+
+    printf("Exercice 8 - Verification\n");
+
+    printf("Liste deja triee :\n");
+    trierNombres(dejaTrie, 5);
+    afficherNombres(dejaTrie, 5);
+
+    printf("Liste inversee :\n");
+    trierNombres(inverse, 5);
+    afficherNombres(inverse, 5);
+
+    printf("Liste avec doublons :\n");
+    trierNombres(doublons, 5);
+    afficherNombres(doublons, 5);
+
+    printf("\n");
+
+    // Exercice 9
+    char prenomsCarnet[5][30] = {"Thomas", "Alex", "Lucas", "Marie", "Nathan"};
+    char nomsCarnet[5][30] = {"Martin", "Dupont", "Petit", "Durand", "Leroy"};
+
+    printf("Exercice 9 - Comparaison du carnet\n");
+
+    printf("Avant le tri :\n");
+
+    for(int i = 0; i < 5; i++)
+    {
+        printf("%s %s\n", prenomsCarnet[i], nomsCarnet[i]);
+    }
+
+    // Trier les contacts selon leur prenom
+    for(int i = 0; i < 5 - 1; i++)
+    {
+        for(int j = i + 1; j < 5; j++)
+        {
+            if(strcmp(prenomsCarnet[i], prenomsCarnet[j]) > 0)
+            {
+                char tempPrenom[30];
+                char tempNom[30];
+
+                strcpy(tempPrenom, prenomsCarnet[i]);
+                strcpy(prenomsCarnet[i], prenomsCarnet[j]);
+                strcpy(prenomsCarnet[j], tempPrenom);
+
+                strcpy(tempNom, nomsCarnet[i]);
+                strcpy(nomsCarnet[i], nomsCarnet[j]);
+                strcpy(nomsCarnet[j], tempNom);
+            }
+        }
+    }
+
+    printf("\nApres le tri :\n");
+
+    for(int i = 0; i < 5; i++)
+    {
+        printf("%s %s\n", prenomsCarnet[i], nomsCarnet[i]);
+    }
+
+    return 0;
+}
+
